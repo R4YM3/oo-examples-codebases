@@ -1,0 +1,6 @@
+services:
+  enabled:
+    - node
+    - python
+    - dotnet
+  config: {}

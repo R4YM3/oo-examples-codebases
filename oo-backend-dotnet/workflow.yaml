@@ -1,0 +1,19 @@
+name: oo-backend-dotnet
+root: "."
+
+startup_window: runtime
+
+windows:
+  - runtime:
+      root: "."
+      layout: main-vertical
+      panes:
+        - web: 'pnpm dev:web'
+        - api: 'pnpm dev:api'
+        - worker: 'pnpm worker'
+  - quality:
+      root: "."
+      panes:
+        - tests: 'pnpm test:watch'
+        - logs: 'pnpm logs'
+        - shell: 'zsh -l'

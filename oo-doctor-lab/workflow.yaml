@@ -1,0 +1,11 @@
+name: oo-doctor-lab
+root: "."
+
+startup_window: lab
+
+windows:
+  - lab:
+      root: "."
+      panes:
+        - shell: 'zsh -l'
+        - notes: 'cat README.md'

@@ -1,0 +1,5 @@
+services:
+  enabled:
+    - node
+    - python
+  config: {}

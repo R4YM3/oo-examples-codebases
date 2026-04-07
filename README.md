@@ -32,3 +32,5 @@ For each codebase validate:
 4. `oo start`
 5. `oo status`
 6. `oo profile show`
+
+Every codebase ships with `workflow.yaml` and `override.yaml` to showcase pane/watcher/log-oriented startup patterns.
