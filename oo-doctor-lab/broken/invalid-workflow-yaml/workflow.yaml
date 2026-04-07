@@ -1,0 +1,5 @@
+name: invalid
+root: "./"
+windows:
+  - app
+    bad_key: true

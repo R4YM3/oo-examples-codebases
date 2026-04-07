@@ -1,0 +1,14 @@
+{
+  "name": "oo-backend-python",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "node web/server.mjs",
+    "dev:api": "python3 -m uvicorn api.app.main:app --reload --port 5000",
+    "test:web": "node web/test-once.mjs",
+    "test:watch": "node web/test-watch.mjs",
+    "worker": "python3 api/app/worker.py",
+    "logs": "python3 api/app/logs.py",
+    "health": "python3 api/app/health.py"
+  }
+}

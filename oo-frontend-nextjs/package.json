@@ -1,0 +1,22 @@
+{
+  "name": "oo-frontend-nextjs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node web/server.mjs",
+    "dev:web": "node web/server.mjs",
+    "dev:api": "node api/server.mjs",
+    "test": "node scripts/test-once.mjs",
+    "test:watch": "node scripts/test-watch.mjs",
+    "lint": "node scripts/lint.mjs",
+    "format": "node scripts/format-once.mjs",
+    "format:watch": "node scripts/format-watch.mjs",
+    "worker": "node workers/queue-worker.mjs",
+    "logs": "node scripts/log-tail.mjs",
+    "seed": "node scripts/seed.mjs",
+    "health": "node scripts/health.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

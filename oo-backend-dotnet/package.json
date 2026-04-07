@@ -1,0 +1,13 @@
+{
+  "name": "oo-backend-dotnet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "node web/server.mjs",
+    "dev:api": "dotnet run --project api/src/Api/Api.csproj",
+    "test:web": "node web/test-once.mjs",
+    "test:watch": "node web/test-watch.mjs",
+    "worker": "dotnet run --project api/src/Worker/Worker.csproj",
+    "logs": "node web/logs.mjs"
+  }
+}

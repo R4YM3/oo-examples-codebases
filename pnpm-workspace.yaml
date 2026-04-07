@@ -1,0 +1,4 @@
+packages:
+  - oo-frontend-nextjs
+  - oo-backend-python
+  - oo-backend-dotnet
